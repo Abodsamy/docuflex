@@ -17,7 +17,7 @@ class RegisterScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Custom_RichText(),
+              const CustomRichText(),
               const SizedBox(
                 height: 50,
               ),
@@ -41,7 +41,7 @@ class RegisterScreen extends StatelessWidget {
                 suffixIcon: Icon(Icons.visibility),
               ),
               const SizedBox(height: 40,),
-              Custom_ElevatedButton(
+              CustomElevatedButton(
                 width: double.infinity,
                 backgroundColor: const Color(0xff5E63DB),
                 text: "Register", onPressed: () {  },
@@ -49,7 +49,7 @@ class RegisterScreen extends StatelessWidget {
               const SizedBox(height: 10,),
               const CustomDivider(),
               const SizedBox(height: 10,),
-              Custom_ElevatedButton(
+              CustomElevatedButton(
                 width: double.infinity,
                 backgroundColor: const Color(0xff5E63DB),
                 text: "Already has an account", onPressed: () {

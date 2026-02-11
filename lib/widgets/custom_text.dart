@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class Custom_Text extends StatelessWidget {
-  const Custom_Text({super.key});
+class CustomText extends StatelessWidget {
+  const CustomText({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -16,14 +16,14 @@ class ForgotPassword extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Custom_RichText(),
+            const CustomRichText(),
             const SizedBox(height: 40),
             const CustomTextField(
               labelTex: 'Email',
               hintText: 'Enter your email',
             ),
             const SizedBox(height: 40),
-            Custom_ElevatedButton(
+            CustomElevatedButton(
               width: double.infinity,
               backgroundColor: const Color(0xff5E63DB),
               text: "Send result email",

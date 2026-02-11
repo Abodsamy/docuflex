@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class Custom_RichText extends StatelessWidget {
-  const Custom_RichText({super.key});
+class CustomRichText extends StatelessWidget {
+  const CustomRichText({super.key});
 
   @override
   Widget build(BuildContext context) {

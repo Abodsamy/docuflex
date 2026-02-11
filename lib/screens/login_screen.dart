@@ -26,9 +26,9 @@ class LoginScreen extends StatelessWidget {
                 const SizedBox(
                   height: 60,
                 ),
-                const Custom_RichText(),
+                const CustomRichText(),
                 const SizedBox(height: 20),
-                const Custom_Text(),
+                const CustomText(),
                 const SizedBox(height: 30),
                 const CustomTextField(
                   labelTex: 'Email',
@@ -58,7 +58,7 @@ class LoginScreen extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 10),
-                Custom_ElevatedButton(
+                CustomElevatedButton(
                   backgroundColor: const Color(0xff5E63DB),
                   text: 'NEXT',
                   width: double.infinity, onPressed: () {  },

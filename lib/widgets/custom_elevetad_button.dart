@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class Custom_ElevatedButton extends StatelessWidget {
-  Custom_ElevatedButton(
+class CustomElevatedButton extends StatelessWidget {
+  CustomElevatedButton(
       {super.key,
         required this.backgroundColor,
         required this.text,
