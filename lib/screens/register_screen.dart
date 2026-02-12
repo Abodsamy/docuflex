@@ -27,11 +27,26 @@ class RegisterScreen extends StatelessWidget {
               ),
               const SizedBox(height: 20),
               const CustomTextField(
+                hintText: 'Enter your phone',
+                labelTex: 'phone',
+                obscureText: true,
+                suffixIcon: Icon(Icons.phone),
+              ),
+              const SizedBox(
+                height: 20,
+              ),
+              const CustomTextField(
+                hintText: 'Enter your name',
+                labelTex: "name",
+                obscureText: true,
+              ),
+              const SizedBox(height: 20),
+
+              const CustomTextField(
                 hintText: 'Enter your password',
                 labelTex: 'Password',
                 obscureText: true,
                 suffixIcon: Icon(Icons.visibility),
-
               ),
               const SizedBox(height: 20),
               const CustomTextField(
@@ -40,25 +55,28 @@ class RegisterScreen extends StatelessWidget {
                 obscureText: true,
                 suffixIcon: Icon(Icons.visibility),
               ),
-              const SizedBox(height: 40,),
+              const SizedBox(height: 20),
               CustomElevatedButton(
                 width: double.infinity,
                 backgroundColor: const Color(0xff5E63DB),
-                text: "Register", onPressed: () {  },
+                text: "Register",
+                onPressed: () {},
               ),
-              const SizedBox(height: 10,),
               const CustomDivider(),
-              const SizedBox(height: 10,),
+              const SizedBox(
+                height: 10,
+              ),
               CustomElevatedButton(
                 width: double.infinity,
                 backgroundColor: const Color(0xff5E63DB),
-                text: "Already has an account", onPressed: () {
-                Navigator.pop(
-                  context,
-                  MaterialPageRoute(
-                      builder: (context) => const LoginScreen()),
-                );
-              },
+                text: "Already has an account",
+                onPressed: () {
+                  Navigator.pop(
+                    context,
+                    MaterialPageRoute(
+                        builder: (context) => const LoginScreen()),
+                  );
+                },
               ),
             ],
           ),
